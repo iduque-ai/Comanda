@@ -1,0 +1,25 @@
+# Dependencias
+node_modules/
+.pnp
+.pnp.js
+
+# Compilacion y Vercel local
+dist/
+dist-ssr/
+.vercel/
+*.local
+
+# Variables de entorno y claves privadas
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.log
